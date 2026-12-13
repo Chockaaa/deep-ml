@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:41:17.785Z",
+  "generated_at": "2026-12-13T08:52:06.889Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -246,6 +246,17 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-13T08:41:11.998Z",
       "last_pushed_at": "2026-12-13T08:41:11.998Z"
+    },
+    "math:409": {
+      "kind": "math",
+      "id": "409",
+      "title": "Schur Complements and the Partitioned Inverse",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/409",
+      "path": "math/0409-schur-complements-and-the-partitioned-inverse",
+      "first_solved_at": "2026-12-13T08:52:01.112Z",
+      "last_pushed_at": "2026-12-13T08:52:01.112Z"
     }
   }
 }
