@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:57:39.888Z",
+  "generated_at": "2026-12-21T12:24:35.129Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -431,6 +431,17 @@
       "last_pushed_at": "2026-12-21T11:57:38.865Z",
       "language": "python",
       "lines": 34
+    },
+    "math:454": {
+      "kind": "math",
+      "id": "454",
+      "title": "Bayesian Linear Regression: Posterior and Posterior Predictive",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/454",
+      "path": "math/0454-bayesian-linear-regression-posterior-and-posterior-predictive",
+      "first_solved_at": "2026-12-21T12:24:34.036Z",
+      "last_pushed_at": "2026-12-21T12:24:34.036Z"
     }
   }
 }
